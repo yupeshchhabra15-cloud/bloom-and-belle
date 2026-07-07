@@ -1,0 +1,47 @@
+/* A Tasklet theme + DaisyUI + Tailwind CSS are loaded from CDN. You may edit this file to extend or add styles as needed. */
+
+/* Brand palette override: rose & gold, suited to a girls' fashion boutique.
+   index.html is regenerated on every build, so brand colors live here instead. */
+[data-theme='alfred-light'] {
+  --color-primary: #b3486a;
+  --color-primary-content: #fff5f7;
+  --color-secondary: #c88a3a;
+  --color-secondary-content: #fff5f7;
+  --color-accent: #b3486a;
+  --color-accent-content: #fff5f7;
+  --color-neutral: #3a1420;
+  --color-neutral-content: #fdf1f4;
+  --color-base-100: #fffaf9;
+  --color-base-200: #fdf1f2;
+  --color-base-300: #f3dfe2;
+}
+[data-theme='alfred-dark'] {
+  --color-base-100: #1c1216;
+  --color-base-200: #26181d;
+  --color-base-300: #362128;
+  --color-primary: #e07a9e;
+  --color-primary-content: #1c1216;
+  --color-secondary: #e0ab5c;
+  --color-secondary-content: #1c1216;
+  --color-accent: #e07a9e;
+  --color-accent-content: #1c1216;
+}
+
+.brand-logo {
+  font-family: 'Great Vibes', cursive;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  background: linear-gradient(120deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-amp {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-style: italic;
+  background: none;
+  -webkit-text-fill-color: initial;
+  color: color-mix(in srgb, var(--color-base-content) 45%, transparent);
+}
